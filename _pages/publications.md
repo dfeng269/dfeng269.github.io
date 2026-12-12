@@ -40,3 +40,5 @@ Wang, H., Yang, Z., Li, X., **Huang, D.**, Yu, S., He, J., Li, Y., Yan, J. (2020
 Ge, S., Li, J., **Huang, D.**, Cai, Y., Fang, J., Jiang, H., Hu, B. (2019). **Strong static magnetic field delayed the early development of zebrafish.** *Open Biology*, 9, 190137. [DOI](https://doi.org/10.1098/rsob.190137).
 
 Zhao, L., Han, D., Zhu, J., Bi, D., Ding, T., Zhu, X., **Huang, D.**, Zhang, Y., Lu, L., Wu, W., Gao, Y., Liu, H., Huang, Q., Wei, Q., Yao, X. (2023). **The RNA m6A-Binding Protein YTHDC1 Is Downregulated and Associated With M2 Macrophage Infiltration in Muscle-Invasive Bladder Cancer.** *Clinical Medicine Insights: Oncology*, 17, 11795549231203150. [DOI](https://doi.org/10.1177/11795549231203150).
+
+王昆，聂珂，**黄登烽**，王晗，胡兵（2015）。**斑马鱼视觉系统生物钟的研究进展**。《生命科学》，27(11)，1441-1447。[DOI](https://doi.org/10.13376/j.cbls/2015199)
